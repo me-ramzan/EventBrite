@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryScreenData ContentHash="yQydQpmukUuRZLFS_5Wi8g" Reference="atHFHWQ0w0yeCzjXM1Czmg/kJG58wkN4kWHv0O2hxwK6g" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryScreenData.Data>
+    <TargetApp x:Key="TargetApp" Area="-9, -9, 1938, 1048" BrowserType="Chrome" ContentHash="NsBKQcW2q0e09a13k5SJQQ" IconBase64="iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAAEnQAABJ0Ad5mH3gAAAGKSURBVDhPhVM9SwNBEF3xAwt7WxFFMSCI5mZPEE4stLLZnTOCYLCwELURLO38E1Z2NoKCVhKwsBBEEAv/gIVgwNztRQg2WWcva3K5XMyDx8G8925vZudYNyh0JwLhzkXSXQxFftyW/4f2vAEloRAifwoRdJIK4SHwnW3NWJ+1t0MXvWEy3qeDaSrJzzViv401oHfnBwOE26xAF17aaAPK54cpQxhIOIpwYUptAKdTD6hWS3qU76zaOGNUeE2In9+bMGqlJgLk66T9tHy8FAsVAbOtIlE6x6ZHcwMKnf3Qhwuqv7d5LIMCH2OBD8sp4ZFYTdWyWDPtsQgdN0PMoFOm55WZjRIcNOaG4haqCDOdZqjTrbyFEs6o96ISMBmbu4ECL4mwMv1bqYkvkc/RMl0TT0KZXymjN2Ilc42wlXiBptM/aDY7Zp3NF8bDRKgkPHXS1my8sUhU7LmFTUp+aqMtmFWmfm8yAwmaNjpW+Q/2Z9oj43M6SLyrSGfJWnsjEu60uWIz0HhhMsHYL/brknLbVK1aAAAAAElFTkSuQmCC" Reference="atHFHWQ0w0yeCzjXM1Czmg/kJG58wkN4kWHv0O2hxwK6g" Selector="&lt;html app='chrome.exe' title='Eventbrite - Discover the Best Local Events &amp;amp; Things to Do' /&gt;" Url="https://www.eventbrite.com/" Version="V2">
+      <imageRef attrName="InformativeScreenshot" originalValue="61555bad9dbbec7095c674791c671780.jpg" xmlns="">0AnwfDj2o7kW5UWP6CbvnLQ</imageRef>
+    </TargetApp>
+  </ObjectRepositoryScreenData.Data>
+</ObjectRepositoryScreenData>

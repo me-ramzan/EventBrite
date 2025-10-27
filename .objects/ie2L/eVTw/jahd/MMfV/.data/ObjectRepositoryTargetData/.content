@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="aM9Q3UOYF0uwvEkQF0Q2ow" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="eventbrite.com/signin" DesignTimeRectangle="259, 797, 450, 55" DesignTimeScaleFactor="1.25" ElementType="Button" FullSelectorArgument="&lt;webctrl aaname='Sign in with Google' tag='BUTTON' type='button' /&gt;" Guid="d76c503b-17fd-4a80-9d8a-f730bdbf9c7e" ImageBase64="" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Eventbrite - Log In and Sign In' /&gt;" SearchSteps="Selector" Version="V5" Visibility="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="06b84129f0ca0c71418c3b82f3dff46b.png" xmlns="">0qseNhyLYgEuaLquCnGNA0g</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

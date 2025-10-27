@@ -1,0 +1,14 @@
+﻿{
+  "Name": "Sign in with Google",
+  "Type": "Element",
+  "TaxonomyType": "Button",
+  "Id": "MMfVGxfITU-Ug-5S5JzKdw",
+  "Reference": "atHFHWQ0w0yeCzjXM1Czmg/MMfVGxfITU-Ug-5S5JzKdw",
+  "ParentRef": "atHFHWQ0w0yeCzjXM1Czmg/jahdLWhOm0SArQCLs8TClw",
+  "Created": "2025-01-28T18:11:29.8335695Z",
+  "Updated": "2025-01-28T18:11:29.8335695Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=24.12.4.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=24.12.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

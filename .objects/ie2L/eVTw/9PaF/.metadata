@@ -1,0 +1,13 @@
+﻿{
+  "Name": "Chrome Orders_1764358596573_20250128_184412_2",
+  "Type": "Screen",
+  "Id": "9PaFV4rI3kOarxW-1LYy6g",
+  "Reference": "atHFHWQ0w0yeCzjXM1Czmg/9PaFV4rI3kOarxW-1LYy6g",
+  "ParentRef": "atHFHWQ0w0yeCzjXM1Czmg/eVTw_3O4Ck-aZE8fyaACsA",
+  "Created": "2025-01-28T19:18:46.7477148Z",
+  "Updated": "2025-01-28T19:18:46.7477148Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=24.12.4.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=24.12.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

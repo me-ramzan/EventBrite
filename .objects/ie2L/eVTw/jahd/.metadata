@@ -1,0 +1,13 @@
+﻿{
+  "Name": "Chrome Eventbrite - Discover the Best Local E",
+  "Type": "Screen",
+  "Id": "jahdLWhOm0SArQCLs8TClw",
+  "Reference": "atHFHWQ0w0yeCzjXM1Czmg/jahdLWhOm0SArQCLs8TClw",
+  "ParentRef": "atHFHWQ0w0yeCzjXM1Czmg/eVTw_3O4Ck-aZE8fyaACsA",
+  "Created": "2025-01-28T18:10:38.6571651Z",
+  "Updated": "2025-01-28T18:10:38.6571651Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=24.12.4.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=24.12.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}
